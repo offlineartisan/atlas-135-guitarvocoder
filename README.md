@@ -1,10 +1,16 @@
 # atlas-135-guitarvocoder
 
-Dedicated talking-guitar cross-synthesis vocoder imprinting mic voice onto guitar carrier
+**Talking strings** · Make a string carrier follow speech formants.
+
+![Atlas 135 Talking strings CLAP editor with Pickup, Decay, Formant and Blend controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [duncanwold/GuitarVocoder](https://github.com/duncanwold/GuitarVocoder) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Dedicated talking-guitar cross-synthesis vocoder imprinting mic voice onto guitar carrier
 
 ## Download (Linux & macOS CLAP)
 
