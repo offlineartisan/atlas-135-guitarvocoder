@@ -1,6 +1,6 @@
 [package]
 name = "atlas-135-guitarvocoder"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Dedicated talking-guitar cross-synthesis vocoder imprinting mic voice onto guitar carrier"
